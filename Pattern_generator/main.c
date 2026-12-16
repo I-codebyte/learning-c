@@ -11,7 +11,7 @@ int main(void){
 
     int input = 0;
 
-    printf("1. Print Multiplication Table\n2. Print a Pyramide\n3. Print a Diamond\n4. Print Pascal Triangle\n5. Exit\n");
+    printf("1. Print Multiplication Table\n2. Print a Pyramide\n3. Print a Diamond\n4. Print Pascal's Triangle\n5. Exit\n");
     printf("Enter a pattern to perform: ");
     if(scanf("%d", &input) != 1 || input == 0){
         printf("Invalid Input!");
