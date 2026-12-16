@@ -12,6 +12,13 @@ typedef struct {
     char password[NAME_LEN];
 } Account;
 
+enum Menu {
+    CHECK_BALANCE = 1,
+    DEPOSIT,
+    WITHDRAW,
+    EXIT
+};
+
 void deposit(Account *acptr);
 void check_balance(Account *acptr);
 void withdraw(Account *acptr);
@@ -23,7 +30,7 @@ int main(){
     };
     char username[NAME_LEN];
     char password[NAME_LEN];
-    int choice = 0;
+    enum Menu choice;
 
     printf("Login\n");
     printf("*****************\n");
@@ -62,16 +69,16 @@ int main(){
 
         switch (choice)
         {
-        case 1:
+        case CHECK_BALANCE:
             check_balance(&acc1);
             break;
-        case 2:
+        case DEPOSIT:
             deposit(&acc1);
             break;
-        case 3:
+        case WITHDRAW:
             withdraw(&acc1);
             break;
-        case 4:
+        case EXIT:
             printf("Goodbye\n");
             break;        
         default:

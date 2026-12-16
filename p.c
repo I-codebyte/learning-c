@@ -1,13 +1,15 @@
 #include <stdio.h>
+#include <string.h>
 
 int main(void){
 
-    unsigned int gg = 0;
+    char arr[5] = "Pole";
+    char arr1[5] = {'B', 'o', 'o', 'k'};
 
-    if(scanf("%u", &gg) != 1){
-        printf("%u\n", gg);
-    } else printf("%u\n", gg);
+    printf("length of arr: %zu\n", sizeof(arr)/sizeof(arr[0]));
+    printf("length of arr with strlen: %zu\n", strlen(arr));
 
+    printf("arr: %s\narr1: %s\n", arr, arr1);
 
     return 0;   
 }
