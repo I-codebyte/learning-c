@@ -3,13 +3,15 @@
 
 int main(void){
 
-    char arr[5] = "Pole";
-    char arr1[5] = {'B', 'o', 'o', 'k'};
+   char dum[]="this is a dummy word";
+    char dum2[5];
 
-    printf("length of arr: %zu\n", sizeof(arr)/sizeof(arr[0]));
-    printf("length of arr with strlen: %zu\n", strlen(arr));
-
-    printf("arr: %s\narr1: %s\n", arr, arr1);
+    strcpy(dum2, dum);
+    printf("%s\n", dum2);
+    printf("&dum: %p\n", &dum);
+    printf("&dum2: %p\n", &dum2);
+    printf("size of dum: %zu\n", sizeof(dum)/sizeof(dum[0]));
+    printf("size of dum1: %zu\n", sizeof(dum2)/sizeof(dum2[0]));
 
     return 0;   
 }
